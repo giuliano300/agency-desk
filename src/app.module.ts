@@ -11,6 +11,7 @@ import { ContractsModule } from './contracts/contracts.module';
 import { SupportHoursModule } from './support-hours/support-hours.module';
 import { DashboardModule } from './dashboard/dashboard.module';
 import { ServicesModule } from './services/services.module';
+import { SeederModule } from './seeder/seeder.module';
 
 @Module({
   imports: [
@@ -23,7 +24,8 @@ import { ServicesModule } from './services/services.module';
     ContractsModule,
     SupportHoursModule,
     DashboardModule,
-    ServicesModule
+    ServicesModule,
+    SeederModule
   ],
   controllers: [AppController],
   providers: [AppService],

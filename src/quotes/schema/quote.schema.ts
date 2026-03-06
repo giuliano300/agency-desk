@@ -39,6 +39,7 @@ export class Quote {
   @Prop({ default: 'draft' })
   status: string;
 
+
 }
 
 export const QuoteSchema = SchemaFactory.createForClass(Quote);
